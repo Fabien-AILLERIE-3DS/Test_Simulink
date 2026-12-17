@@ -1,0 +1,28 @@
+{
+ "version":3,
+ "baseUrl":"support/slwebview_files",
+ "homeHid":1,
+ "sections":[
+  {
+   "hid":1,
+   "sid":"Simple_Simulink_Model",
+   "name":"Simple_Simulink_Model",
+   "fullname":"Simple_Simulink_Model",
+   "label":"Simple_Simulink_Model",
+   "parent":0,
+   "descendantIDs":[
+    2
+   ],
+   "descendantsURL":"support/slwebview_files/Simple_Simulink_Model_diagrams_1.json",
+   "sysViewURL":"support/slwebview_files/Simple_Simulink_Model_p.json"
+  }
+ ],
+ "optViews":[
+ ],
+ "display":{
+  "informer":false,
+  "notes":false
+ },
+ "iconsUrl":"support/slwebview_files/icon.css",
+ "lod":true
+}
